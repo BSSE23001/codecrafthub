@@ -19,6 +19,8 @@ const PORT = 5000;
 // Middleware to parse JSON request bodies
 app.use(express.json());
 
+app.use(express.static(path.join(__dirname, "public")));
+
 // Path to JSON file
 const DATA_FILE = path.join(__dirname, "courses.json");
 
